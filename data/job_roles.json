@@ -1,0 +1,290 @@
+{
+  "job_roles": [
+    {
+      "title": "Software Engineer",
+      "keywords": ["python", "java", "javascript", "coding", "programming", "software development", "algorithms", "data structures"],
+      "skills": ["problem solving", "teamwork", "git", "api", "debugging"]
+    },
+    {
+      "title": "Data Scientist",
+      "keywords": ["machine learning", "data analysis", "python", "statistics", "sql", "data visualization", "pandas", "numpy"],
+      "skills": ["analytical thinking", "communication", "mathematics", "research"]
+    },
+    {
+      "title": "Full Stack Developer",
+      "keywords": ["react", "node.js", "javascript", "html", "css", "mongodb", "express", "frontend", "backend"],
+      "skills": ["web development", "responsive design", "rest api", "database"]
+    },
+    {
+      "title": "DevOps Engineer",
+      "keywords": ["docker", "kubernetes", "aws", "azure", "ci/cd", "jenkins", "terraform", "ansible", "linux"],
+      "skills": ["automation", "monitoring", "cloud computing", "scripting"]
+    },
+    {
+      "title": "Machine Learning Engineer",
+      "keywords": ["tensorflow", "pytorch", "deep learning", "neural networks", "nlp", "computer vision", "model deployment"],
+      "skills": ["python", "mathematics", "research", "optimization"]
+    },
+    {
+      "title": "Frontend Developer",
+      "keywords": ["react", "angular", "vue.js", "javascript", "html", "css", "ui/ux", "responsive design"],
+      "skills": ["design", "user experience", "cross-browser compatibility"]
+    },
+    {
+      "title": "Backend Developer",
+      "keywords": ["node.js", "python", "java", "spring", "django", "flask", "api", "database", "microservices"],
+      "skills": ["system design", "scalability", "security", "database management"]
+    },
+    {
+      "title": "Data Analyst",
+      "keywords": ["excel", "sql", "tableau", "power bi", "data visualization", "statistics", "reporting"],
+      "skills": ["analytical skills", "business intelligence", "data interpretation"]
+    },
+    {
+      "title": "Cloud Architect",
+      "keywords": ["aws", "azure", "gcp", "cloud infrastructure", "serverless", "cloud security", "migration"],
+      "skills": ["architecture design", "cost optimization", "scalability"]
+    },
+    {
+      "title": "Mobile App Developer",
+      "keywords": ["android", "ios", "react native", "flutter", "kotlin", "swift", "mobile development"],
+      "skills": ["ui design", "mobile optimization", "app deployment"]
+    },
+    {
+      "title": "Product Manager",
+      "keywords": ["product strategy", "roadmap", "user research", "agile", "scrum", "stakeholder management"],
+      "skills": ["leadership", "communication", "analytical thinking", "prioritization"]
+    },
+    {
+      "title": "UI/UX Designer",
+      "keywords": ["figma", "sketch", "adobe xd", "user interface", "user experience", "wireframing", "prototyping"],
+      "skills": ["design thinking", "creativity", "empathy", "visual design"]
+    },
+    {
+      "title": "QA Engineer",
+      "keywords": ["testing", "automation", "selenium", "quality assurance", "test cases", "bug tracking"],
+      "skills": ["attention to detail", "analytical skills", "communication"]
+    },
+    {
+      "title": "Business Analyst",
+      "keywords": ["requirements gathering", "process improvement", "data analysis", "stakeholder management", "documentation"],
+      "skills": ["communication", "problem solving", "business acumen"]
+    },
+    {
+      "title": "Cybersecurity Analyst",
+      "keywords": ["security", "penetration testing", "network security", "vulnerability assessment", "firewall", "encryption"],
+      "skills": ["ethical hacking", "risk assessment", "incident response"]
+    }
+    ,
+    {
+      "title": "Mechanical Engineer",
+      "keywords": ["mechanical engineering", "solidworks", "autocad", "manufacturing", "thermodynamics", "mechanics", "cad", "design"],
+      "skills": ["problem solving", "design analysis", "project management", "materials"]
+    },
+    {
+      "title": "Electrical Engineer",
+      "keywords": ["electrical engineering", "circuits", "power systems", "electronics", "pcb", "matlab", "embedded systems"],
+      "skills": ["signal processing", "hardware design", "testing", "simulation"]
+    },
+    {
+      "title": "Civil Engineer",
+      "keywords": ["civil engineering", "structural", "construction", "autocad", "staad", "site management", "surveying", "estimation"],
+      "skills": ["project planning", "safety", "quality control", "design"]
+    },
+    {
+      "title": "Chemical Engineer",
+      "keywords": ["chemical engineering", "process engineering", "thermodynamics", "reaction engineering", "plant design", "simulation"],
+      "skills": ["process optimization", "safety", "quality assurance", "data analysis"]
+    },
+    {
+      "title": "Biotechnology Researcher",
+      "keywords": ["biotechnology", "molecular biology", "genetics", "lab techniques", "cell culture", "PCR", "research"],
+      "skills": ["data analysis", "documentation", "experiment design", "collaboration"]
+    },
+    {
+      "title": "Aerospace Engineer",
+      "keywords": ["aerospace", "fluid dynamics", "structures", "composites", "avionics", "matlab", "simulation"],
+      "skills": ["modeling", "testing", "technical writing", "systems engineering"]
+    },
+    {
+      "title": "Industrial Engineer",
+      "keywords": ["industrial engineering", "lean", "six sigma", "operations", "supply chain", "optimization", "process improvement"],
+      "skills": ["statistics", "project management", "workflow design", "quality"]
+    },
+    {
+      "title": "Financial Analyst",
+      "keywords": ["finance", "financial modeling", "excel", "valuation", "budgeting", "forecasting", "accounts"],
+      "skills": ["analysis", "presentations", "reporting", "stakeholder communication"]
+    },
+    {
+      "title": "Investment Banking Analyst",
+      "keywords": ["investment banking", "DCF", "valuations", "pitch books", "mergers", "acquisitions", "excel", "powerpoint"],
+      "skills": ["financial modeling", "research", "communication", "time management"]
+    },
+    {
+      "title": "Accountant",
+      "keywords": ["accounting", "ledger", "tax", "GAAP", "audit", "financial statements", "reconciliation"],
+      "skills": ["attention to detail", "compliance", "reporting", "excel"]
+    },
+    {
+      "title": "Auditor",
+      "keywords": ["audit", "internal controls", "risk", "compliance", "SOX", "reporting"],
+      "skills": ["documentation", "analysis", "communication", "ethics"]
+    },
+    {
+      "title": "Risk Analyst",
+      "keywords": ["risk", "compliance", "modeling", "credit risk", "market risk", "operational risk"],
+      "skills": ["statistics", "data analysis", "reporting", "stakeholder management"]
+    },
+    {
+      "title": "Marketing Specialist",
+      "keywords": ["marketing", "campaigns", "seo", "sem", "content", "social media", "branding", "analytics"],
+      "skills": ["communication", "creativity", "data analysis", "planning"]
+    },
+    {
+      "title": "Sales Manager",
+      "keywords": ["sales", "pipeline", "CRM", "targets", "negotiation", "lead generation", "strategy"],
+      "skills": ["leadership", "communication", "analytics", "customer relations"]
+    },
+    {
+      "title": "Operations Manager",
+      "keywords": ["operations", "process", "supply chain", "inventory", "logistics", "planning", "KPI"],
+      "skills": ["leadership", "analysis", "optimization", "collaboration"]
+    },
+    {
+      "title": "Project Manager",
+      "keywords": ["project management", "planning", "scheduling", "risk", "stakeholder", "agile", "scrum", "pmp"],
+      "skills": ["communication", "leadership", "reporting", "organization"]
+    },
+    {
+      "title": "Network Engineer",
+      "keywords": ["networking", "cisco", "routing", "switching", "firewall", "vpn", "tcp/ip", "dns", "dhcp"],
+      "skills": ["troubleshooting", "documentation", "security", "monitoring"]
+    },
+    {
+      "title": "System Administrator",
+      "keywords": ["linux", "windows server", "active directory", "automation", "bash", "powershell", "monitoring"],
+      "skills": ["troubleshooting", "security", "backup", "documentation"]
+    },
+    {
+      "title": "Database Administrator",
+      "keywords": ["database", "sql", "postgres", "mysql", "oracle", "backup", "performance", "replication"],
+      "skills": ["query optimization", "security", "monitoring", "documentation"]
+    },
+    {
+      "title": "Data Engineer",
+      "keywords": ["data engineering", "etl", "pipelines", "spark", "hadoop", "airflow", "python", "sql"],
+      "skills": ["system design", "optimization", "cloud", "automation"]
+    },
+    {
+      "title": "AI Researcher",
+      "keywords": ["artificial intelligence", "research", "machine learning", "deep learning", "papers", "experiments"],
+      "skills": ["python", "mathematics", "writing", "experimentation"]
+    },
+    {
+      "title": "NLP Engineer",
+      "keywords": ["nlp", "language models", "spacy", "transformers", "bert", "tokenization", "text processing"],
+      "skills": ["python", "data processing", "evaluation", "deployment"]
+    },
+    {
+      "title": "Graphic Designer",
+      "keywords": ["design", "photoshop", "illustrator", "figma", "branding", "visual design", "typography"],
+      "skills": ["creativity", "communication", "presentation", "attention to detail"]
+    },
+    {
+      "title": "Interior Designer",
+      "keywords": ["interior design", "autocad", "sketchup", "space planning", "materials", "layouts"],
+      "skills": ["creativity", "client management", "presentation", "planning"]
+    },
+    {
+      "title": "Fashion Designer",
+      "keywords": ["fashion", "design", "illustration", "textiles", "pattern making", "garment construction"],
+      "skills": ["creativity", "trend analysis", "presentation", "communication"]
+    },
+    {
+      "title": "Research Scientist",
+      "keywords": ["research", "experiments", "statistics", "lab", "publication", "methodology"],
+      "skills": ["analysis", "documentation", "collaboration", "ethics"]
+    },
+    {
+      "title": "Physicist",
+      "keywords": ["physics", "mathematics", "models", "simulation", "research", "data analysis"],
+      "skills": ["problem solving", "programming", "analysis", "reporting"]
+    },
+    {
+      "title": "Chemist",
+      "keywords": ["chemistry", "lab", "analysis", "spectroscopy", "chromatography", "formulation"],
+      "skills": ["documentation", "safety", "research", "quality control"]
+    },
+    {
+      "title": "Biologist",
+      "keywords": ["biology", "ecology", "genetics", "lab", "field work", "research"],
+      "skills": ["data analysis", "documentation", "teamwork", "ethics"]
+    },
+    {
+      "title": "Statistician",
+      "keywords": ["statistics", "R", "python", "models", "inference", "hypothesis testing", "data analysis"],
+      "skills": ["communication", "reporting", "mathematics", "research"]
+    },
+    {
+      "title": "Mathematician",
+      "keywords": ["mathematics", "algebra", "calculus", "discrete math", "proofs", "models"],
+      "skills": ["analysis", "research", "problem solving", "communication"]
+    },
+    {
+      "title": "Teacher",
+      "keywords": ["education", "teaching", "lesson plans", "assessment", "curriculum", "classroom management"],
+      "skills": ["communication", "organization", "empathy", "planning"]
+    },
+    {
+      "title": "Lecturer",
+      "keywords": ["lecturer", "teaching", "research", "publication", "syllabus", "university"],
+      "skills": ["presentation", "communication", "organization", "subject expertise"]
+    },
+    {
+      "title": "Instructional Designer",
+      "keywords": ["instructional design", "learning", "curriculum", "LMS", "e-learning", "storyboarding"],
+      "skills": ["communication", "design", "planning", "analysis"]
+    },
+    {
+      "title": "Legal Advisor",
+      "keywords": ["law", "legal", "contracts", "compliance", "case analysis", "litigation"],
+      "skills": ["communication", "research", "documentation", "ethics"]
+    },
+    {
+      "title": "Paralegal",
+      "keywords": ["paralegal", "legal research", "documentation", "case files", "filings"],
+      "skills": ["organization", "communication", "research", "attention to detail"]
+    },
+    {
+      "title": "Nurse",
+      "keywords": ["nursing", "patient care", "clinical", "medication", "documentation", "hospital"],
+      "skills": ["empathy", "communication", "teamwork", "attention to detail"]
+    },
+    {
+      "title": "Pharmacist",
+      "keywords": ["pharmacy", "medication", "dispensing", "drug interactions", "counseling"],
+      "skills": ["communication", "documentation", "ethics", "attention to detail"]
+    },
+    {
+      "title": "Medical Lab Technician",
+      "keywords": ["lab", "diagnostics", "samples", "analysis", "quality", "reporting"],
+      "skills": ["documentation", "precision", "safety", "teamwork"]
+    },
+    {
+      "title": "Public Health Analyst",
+      "keywords": ["public health", "epidemiology", "policy", "data analysis", "programs", "evaluation"],
+      "skills": ["communication", "statistics", "reporting", "collaboration"]
+    },
+    {
+      "title": "Psychologist",
+      "keywords": ["psychology", "counseling", "assessment", "therapy", "research"],
+      "skills": ["empathy", "communication", "documentation", "analysis"]
+    },
+    {
+      "title": "Sociologist",
+      "keywords": ["sociology", "research", "survey", "analysis", "policy", "community"],
+      "skills": ["communication", "statistics", "reporting", "collaboration"]
+    }
+  ]
+}
